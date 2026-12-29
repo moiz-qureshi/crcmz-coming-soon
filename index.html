@@ -292,8 +292,7 @@
 <!-- Script to Show Popup -->
 <script>
   document.getElementById("join-clan-btn").addEventListener("click", function () {
-    document.getElementById("typebot-frame").src = "https://bot.crcmz.me/join";
-    document.getElementById("typebot-popup").style.display = "block";
+    window.location.assign("https://bot.crcmz.me/join");
   });
 
   document.getElementById("vip-clan-btn").addEventListener("click", function () {
